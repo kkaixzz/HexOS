@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>HexOS Browser</title>
+  <link rel='stylesheet' href='src/styles.css'>
+</head>
+<body>
+  <div class='tab-bar'>
+    <div id='tab-strip' class='tab-strip' role='tablist'></div>
+    <button id='new-tab' class='icon-btn' title='New tab' aria-label='New tab'>+</button>
+  </div>
+  <form id='address-form' class='toolbar' autocomplete='off'>
+    <button type='button' id='back' class='icon-btn' title='Back' aria-label='Back'>&larr;</button>
+    <button type='button' id='forward' class='icon-btn' title='Forward' aria-label='Forward'>&rarr;</button>
+    <button type='button' id='reload' class='icon-btn' title='Reload' aria-label='Reload'>&#8635;</button>
+    <button type='button' id='home' class='icon-btn' title='Home' aria-label='Home'>&#8962;</button>
+    <input id='address' type='text' placeholder='Search or enter address' aria-label='Address bar' spellcheck='false'>
+    <button type='button' id='bookmark' class='icon-btn' title='Bookmark this page' aria-label='Bookmark this page'>&#9734;</button>
+  </form>
+  <nav id='bookmarks-bar' class='bookmarks-bar' aria-label='Bookmarks'></nav>
+  <main id='viewport' class='viewport'>
+    <section id='start-page' class='start-page'>
+      <h1>HexOS</h1>
+      <p>Search or type an address in the bar above.</p>
+    </section>
+  </main>
+  <script src='src/app.js'></script>
+</body>
+</html>

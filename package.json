@@ -1,0 +1,11 @@
+{
+  "name": "hexos",
+  "version": "0.1.0",
+  "description": "HexOS web browser",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx serve .",
+    "lint": "node --check src/app.js"
+  }
+}
