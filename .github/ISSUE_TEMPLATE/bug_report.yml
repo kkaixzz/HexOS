@@ -1,0 +1,68 @@
+name: Bug report
+description: Something is not working in the starter browser, the docs or the live app
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem.
+
+        Please search the existing issues first. For account or service problems with the live app, the [contact page](https://os.hexos.rf.gd/contact) is the better place.
+
+        **Security problems:** do not use this form. Follow [SECURITY.md](https://github.com/kkaixzz/HexOS/security/policy) instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did you see the problem?
+      options:
+        - Starter browser in this repository
+        - Live app (os.hexos.rf.gd)
+        - Documentation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps that always trigger the problem.
+      placeholder: |
+        1. Open ...
+        2. Type ...
+        3. Press ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Firefox 130, Chrome 128, Safari 17
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Device and operating system
+      placeholder: Windows 11 laptop, iPhone 15 on iOS 18
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Console errors, screenshots or links. Remove personal information first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the existing issues
+          required: true
+        - label: I did not include passwords, keys, email addresses or other personal information
+          required: true
