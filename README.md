@@ -26,7 +26,6 @@ You can also open `index.html` directly in any modern browser.
 index.html        App shell
 src/app.js        Tabs, navigation and bookmarks
 src/styles.css    Styles
-.github/workflows CI
 ```
 
 ## Known limitations
