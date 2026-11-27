@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">HexOS</title>
+  <desc id="banner-desc">HexOS banner with a cyan hexagon logo and the tagline: A desktop and a phone experience, right in your browser.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="1" stop-color="#0f1b2d"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="2">
+    <polygon points="1100,90 1070,141.96 1010,141.96 980,90 1010,38.04 1070,38.04" opacity="0.35"/>
+    <polygon points="1190,141.96 1160,193.92 1100,193.92 1070,141.96 1100,90 1160,90" opacity="0.55" fill="#22d3ee" fill-opacity="0.08"/>
+    <polygon points="1100,193.92 1070,245.88 1010,245.88 980,193.92 1010,142 1070,142" opacity="0.25"/>
+    <polygon points="1190,245.88 1160,297.84 1100,297.84 1070,245.88 1100,193.92 1160,193.92" opacity="0.4"/>
+  </g>
+  <g>
+    <polygon points="300,160 250,246.6 150,246.6 100,160 150,73.4 250,73.4" fill="none" stroke="url(#cyan)" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="278,160 239,227.5 161,227.5 122,160 161,92.5 239,92.5" fill="#0f1f33" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="200" y="190" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#67e8f9">H</text>
+  </g>
+  <text x="340" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#ffffff">HexOS</text>
+  <text x="344" y="218" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#b6c6da">A desktop and a phone experience, right in your browser.</text>
+  <text x="344" y="264" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#22d3ee">Live at os.hexos.rf.gd</text>
+</svg>

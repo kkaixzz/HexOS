@@ -4,7 +4,21 @@
   <meta charset='UTF-8'>
   <meta name='viewport' content='width=device-width, initial-scale=1'>
   <title>HexOS Browser</title>
+  <meta name='description' content='HexOS Browser: a lightweight, dependency-free web browser shell with tabs, an address bar with built-in search, and bookmarks. The full HexOS desktop and phone experience is live at os.hexos.rf.gd.'>
+  <meta name='theme-color' content='#12141a'>
+  <meta property='og:type' content='website'>
+  <meta property='og:site_name' content='HexOS'>
+  <meta property='og:title' content='HexOS: a desktop and a phone experience, right in your browser'>
+  <meta property='og:description' content='Windows, a Dock, adjustable Liquid Glass, an app store and a phone layout, all in your browser. Try the live demo at os.hexos.rf.gd.'>
+  <meta property='og:url' content='https://os.hexos.rf.gd/'>
+  <meta name='twitter:card' content='summary'>
+  <meta name='twitter:title' content='HexOS: a desktop and a phone experience, right in your browser'>
+  <meta name='twitter:description' content='Try the live demo at os.hexos.rf.gd.'>
   <link rel='stylesheet' href='src/styles.css'>
+  <style>
+    .start-link { margin-top: 20px; padding: 8px 16px; border: 1px solid #7c5cff; border-radius: 16px; color: #e8eaf0; text-decoration: none; font-size: 14px; }
+    .start-link:hover, .start-link:focus-visible { background: #7c5cff; outline: none; }
+  </style>
 </head>
 <body>
   <div class='tab-bar'>
@@ -24,6 +38,7 @@
     <section id='start-page' class='start-page'>
       <h1>HexOS</h1>
       <p>Search or type an address in the bar above.</p>
+      <a class='start-link' href='https://os.hexos.rf.gd/' target='_blank' rel='noopener noreferrer'>Open the full HexOS at os.hexos.rf.gd</a>
     </section>
   </main>
   <script src='src/app.js'></script>
