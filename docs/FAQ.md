@@ -10,9 +10,9 @@ HexOS is a web-based operating system experience. **hexOS** is the desktop versi
 
 No. It runs inside a browser tab. It does not replace Windows, macOS, Linux, Android or iOS.
 
-### Does it cost anything?
+### Is there a paid option?
 
-The live app can be opened for free. The app also has a Premium option that raises limits for large HTML apps. See the live app for details.
+The live app has a hexOS Premium option, introduced in update 27.33. It raises the size limit for HTML apps (free accounts are limited to 600,000 characters). Details are in the live app.
 
 ### Where can I follow the project?
 
@@ -25,7 +25,7 @@ The live app can be opened for free. The app also has a Premium option that rais
 
 ### Which browsers work?
 
-A current version of any major desktop or mobile browser should work. Features such as screen recording in the built-in film studio depend on browser support.
+HexOS is built for modern browsers. Some features depend on the browser. For example, recording in the built-in film studio relies on browser support, and full-length cross-browser recording has not been confirmed.
 
 ### How do I switch between the desktop and the phone experience?
 
@@ -77,7 +77,7 @@ Those sites tell browsers not to display them inside another page. The starter l
 
 ### Where are my starter bookmarks stored?
 
-In your browser's `localStorage`, under the key `hexos.bookmarks`. They never leave your device.
+In your browser's `localStorage`, under the key `hexos.bookmarks`. They stay on your device.
 
 ### Why is there no CI workflow yet?
 

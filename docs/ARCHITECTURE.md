@@ -142,7 +142,7 @@ flowchart TD
 
 ### Storage
 
-Bookmarks are stored as JSON in `localStorage` under `hexos.bookmarks`. Reads and writes are wrapped in `try` and `catch`, so corrupted data falls back to an empty list.
+Bookmarks are stored as JSON in `localStorage` under `hexos.bookmarks`. Reading is wrapped in `try` and `catch`, so corrupted data falls back to an empty list.
 
 ### Isolation
 
